@@ -7,7 +7,7 @@ date: "2025-07-20"
 summary: "Sarah Lee will explore cybersecurity challenges in the AI era."
 permalink: /speakers/ms-sarah-lee/
 image: "/images/speakers/ms-sarah-lee.jpg"
-generated_at: "2026-12-07T18:53:37.138150"
+generated_at: "2026-12-08T17:56:54.966998"
 layout: "base"
 ---
 
