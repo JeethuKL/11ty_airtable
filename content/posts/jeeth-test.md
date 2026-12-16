@@ -8,7 +8,7 @@ tags:
   - speakers
 published: true
 featured: true
-generated_at: "2026-12-15T01:07:33.864229"
+generated_at: "2026-12-16T02:05:32.384680"
 layout: "post"
 ---
 
