@@ -7,7 +7,7 @@ date: "2025-08-15"
 summary: "John Doe's presentation will cover his innovative solutions in the tech industry."
 permalink: /speakers/mr-john-doe/
 image: "/images/speakers/mr-john-doe.jpg"
-generated_at: "2026-12-17T12:42:25.491188"
+generated_at: "2026-12-18T12:19:28.508320"
 layout: "base"
 ---
 
