@@ -8,7 +8,7 @@ tags:
   - ai
 published: true
 featured: true
-generated_at: "2026-12-18T12:19:28.203453"
+generated_at: "2026-12-19T11:44:09.048335"
 layout: "post"
 ---
 
