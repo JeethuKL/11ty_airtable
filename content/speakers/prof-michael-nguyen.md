@@ -7,7 +7,7 @@ date: "2025-10-05"
 summary: "Prof. Nguyen will present the latest in machine learning advancements."
 permalink: /speakers/prof-michael-nguyen/
 image: "/images/speakers/prof-michael-nguyen.jpg"
-generated_at: "2026-12-28T15:59:41.025503"
+generated_at: "2026-12-29T14:47:15.075672"
 layout: "base"
 ---
 
